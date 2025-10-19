@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "TechNova", "industry": "Software", "location": "Hyderabad", "employees": 230, "founded": 2012 },
+  { "id": 2, "name": "GreenWorks", "industry": "Energy", "location": "Bangalore", "employees": 540, "founded": 2015 },
+  { "id": 3, "name": "HealthPlus", "industry": "Healthcare", "location": "Chennai", "employees": 320, "founded": 2014 },
+  { "id": 4, "name": "FinEdge", "industry": "Finance", "location": "Pune", "employees": 410, "founded": 2011 },
+  { "id": 5, "name": "EduSmart", "industry": "Education", "location": "Hyderabad", "employees": 150, "founded": 2018 }
+]
